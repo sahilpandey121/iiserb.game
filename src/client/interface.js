@@ -306,7 +306,7 @@ function settings() {
     stat('All audio', '<button class="choice" id="audio">' + (sound ? 'On' : 'Off') + '</button>') +
     stat('Touch Pedals', '<button class="choice" id="touch">' + (pads ? 'On' : 'Off') + '</button>') +
     stat('Display', '<button class="choice" id="fs">' + (document.fullscreenElement ? 'Windowed' : 'Fullscreen') + '</button>'),
-    [['Done', back]], 'IISER BHOPAL • 2.8 PREVIEW'
+    [['Done', back]], 'IISER BHOPAL • 2.7'
   )
   bindGraphics();bindMusic()
   document.querySelectorAll('[data-s]').forEach(b => b.onclick = () => {
@@ -326,15 +326,13 @@ function help() {
   let h = pads
     ? stat('Steer & Drive', 'Left arrows · Right pedals (REV/BRK · BOOST · GO)') + stat('Reverse', 'Hold REV / BRK (auto-brakes then reverses like S)') + stat('Look Around', 'Swipe screen left/right like GTA mobile') + stat('Walk & Climb', 'Tap Walk → 360° Joystick + RUN / JUMP / ENTER') + stat('Map', 'Pinch to zoom · Drag to pan · Double-tap zoom · Quick chips') + stat('Recover', 'Hold circular arrow for 1 s')
     : stat('Accelerate / Brake / Rev', 'W / S or ↑ / ↓') + stat('Turbo Boost', 'Hold Shift') + stat('Handbrake / Drift', 'Space') + stat('Steer', 'A / D or ← / →') + stat('Exit / Enter & Climb Ladder', 'F  (W/S on ladder)') + stat('Manual reverse', 'Stop · Q then W · Q at rest for Drive') + stat('Lighting (4 modes)', 'L (Day / Golden / Sunset / Night)') + stat('Headlights / Flash', 'U  /  J') + stat('Camera / Aerial / Clear', 'C  /  V  /  G') + stat('Map / Views / Horn', 'M  /  B  /  H') + stat('Mouse look', 'Click the game once, then move the mouse · Esc unlocks and pauses') + stat('Pause / Recover', 'Esc  /  Hold R')
-  dialog('help', 'Controls', stat('Campus radio',pads?'Tap ♫ for playback controls':'[ Previous · ] Next · \\ Pause or play')+stat('Campus Life · Free roam','Face a nearby object. E interacts or enters and exits vehicles. X whistles. Z ends practice or an outing. Space shoots during practice. Use a notice board for directions.')+h + '<p>Drive across any open surface. In Free roam, tap open ground on the map to travel. Use <strong>Exact pin</strong> or Shift-click to ignore landmark snapping. In Endurance, this sets a waypoint.</p><p>Open the map in Free roam. Select <strong>Skywalk → Explore on foot</strong> to climb the stairs. Use W to climb, the left and right arrow keys to turn, and C for first person. Hold R to return to the parked rickshaw. Select Hillside and drag the profile to choose a starting point. Heights above Main Gate are estimated.</p><p>Campus geometry is approximate. Map data © OpenStreetMap contributors · ODbL 1.0.</p>', [['Back', back]], 'CAMPUS DRIVE')
+  dialog('help', 'Controls', stat('Campus radio',pads?'Tap ♫ for playback controls':'[ Previous · ] Next · \\ Pause or play')+stat('Campus Life · Free roam','Face a nearby object. E interacts or enters and exits vehicles. X whistles. Z ends practice or an outing. Space shoots during practice. Use a notice board for directions.')+h + '<p>Drive across any open surface. In Free roam, tap open ground on the map to travel. Use <strong>Exact pin</strong> or Shift-click to ignore landmark snapping. In Endurance, this sets a waypoint.</p><p>Open the map in Free roam. Select <strong>Skywalk → Explore on foot</strong> to climb the stairs. Use W to climb, the left and right arrow keys to turn, and C for first person. Hold R to return to the parked rickshaw. Select Hillside and drag the profile to choose a starting point. Heights above Main Gate are estimated.</p><p>Campus geometry is approximate.</p>', [['Back', back]], 'CAMPUS DRIVE')
 }
 function credits() {
   dialog('credits', 'Donate & Credits',
     '<div class="donateQr" aria-label="Donate with UPI"><span>Support the ride</span><p>A little support goes a long way.</p><a href="upi://pay?pa=Q125399402@ybl&amp;pn=PhonePeMerchant&amp;mc=0000&amp;mode=02&amp;purpose=00" title="Open UPI payment"><img src="./__DONATE_QR__" alt="UPI QR code for Q125399402@ybl"></a><strong>Scan with any UPI app</strong></div>' +
     stat('Made by', 'Sahil Pandey · 4th year EECS') +
-    stat('Special thanks', 'Sankul Rahate and Akshay Murmu') +
-    stat('Also thanks to', 'Astra 6.3, Codex, and Helium') +
-    stat('Map data', '© OpenStreetMap contributors · ODbL 1.0'),
+    stat('Also thanks to', 'Astra 6.3 and Codex'),
     [['Back', back]], 'CAMPUS DRIVE')
 }
 function press(a) {

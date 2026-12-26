@@ -1,6 +1,6 @@
 # Campus Drive · Bhouri
 
-Free, public, zero-backend browser edition of **Campus Drive • IISER Bhopal (Bhouri 2.8.0)**.
+Free, public, zero-backend browser edition of **Campus Drive • IISER Bhopal (Bhouri 2.7)**.
 
 Anyone can open the site and play directly — no player key, no login, no server, no database, and no saved state. Every visit or page reload starts a brand-new game in memory (80 credits, fresh dog trust, fresh records, and default settings).
 
@@ -51,5 +51,4 @@ Import the repository into Vercel with no environment variables required. `verce
 ## Credits
 
 - Made by Sahil Pandey · 4th year EECS
-- Special thanks to Sankul Rahate and Akshay Murmu
-- Map data © OpenStreetMap contributors · ODbL 1.0
+- Also thanks to Astra 6.3 and Codex

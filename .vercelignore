@@ -1,0 +1,12 @@
+.local
+audio-incoming
+*.wav
+.env*
+docs
+node_modules
+test-results
+*.zip
+*.log
+README.md
+AGENTS.md
+test-results-*

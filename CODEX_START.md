@@ -1,0 +1,13 @@
+# First task for Codex in the fresh folder
+
+Paste the following prompt into Codex with the extracted folder open. Use a new folder outside other Git repositories. The release ZIP itself belongs outside this folder.
+
+> Set up this Campus Drive Bhouri 2.7.1 online playtest as a completely new project. Work only in the directory containing this file and package.json. Read README.md, docs/DEPLOY.md, docs/VERIFICATION.md and the build, API and test scripts. Use the supplied editable files. Keep my old projects, remotes, domains and deployments unchanged. Do not import the old index.html, any existing .git or .vercel folder, or my older 3.0.1 project.
+>
+> First check Node 24, Git, Chrome and whether this folder belongs to any existing repository. If this is a clean folder, initialise a new main branch. Run npm ci --include=dev --ignore-scripts, npm run build:secure, npm run browser and npm run regression. Use the actual Chrome executable. Investigate any failures before publishing and preserve the assertions. Check the sign-in, Free roam at the Library, vehicles, map, sports, credits and phone layouts. Use npm run dev for my local playtest. Keep credentials, invite codes and connection strings out of chat, screenshots and Git.
+>
+> Stage only the intended sources, tests, docs, configuration and lockfile. Run npm run repo:check and inspect the staged file list. Create a fresh private GitHub repository named campus-drive-bhouri-private under my signed-in account and verify its visibility before the first push. If the name is already taken, use a fresh unique name. Never attach an old remote. Create a separate Vercel project and a separate PostgreSQL database with TLS. Follow docs/DEPLOY.md. Keep production secrets exclusive to the new production environment. Use a private method for credential entry. Do not paste or print actual secrets into the chat. Keep the game invite-only.
+>
+> Verify the deployed origin using a dedicated temporary player code and npm run verify:live. Confirm real Chrome play, sign-out, persistent credits after signing back in, and access denial without a cookie. Remove the temporary code, redeploy, and verify access again before sharing the new URL with me. Do not distribute invitations or take the old site offline. Report the private repo URL, new deployment URL, commit ID, checks passed, outstanding failures and any account steps you could not perform. After verification, use this project as the baseline for my next gameplay update.
+
+When an account login or a private credential is needed, use the provider's own sign-in or environment settings. Do not send a database password, Vercel token or actual player code in a chat message.

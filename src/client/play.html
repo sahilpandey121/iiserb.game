@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#0e2427">
+  <title>Campus Drive • IISER Bhopal • Bhouri 2.8.0 preview · Campus Life</title>
+  <link rel="stylesheet" href="./__STYLE__">
+  <script defer src="./__SCRIPT__"></script>
+</head>
+<body>
+  <canvas id="gl"></canvas>
+  <div id="romanceFx" aria-hidden="true">
+    <span class="rm-petal" style="left:6%;animation-duration:9.5s;animation-delay:0s"></span>
+    <span class="rm-petal" style="left:19%;animation-duration:11.2s;animation-delay:2.1s;width:10px;height:7px"></span>
+    <span class="rm-petal" style="left:33%;animation-duration:10.4s;animation-delay:4.2s"></span>
+    <span class="rm-petal" style="left:48%;animation-duration:12.6s;animation-delay:1.3s;width:14px;height:9px"></span>
+    <span class="rm-petal" style="left:62%;animation-duration:9.8s;animation-delay:3.4s"></span>
+    <span class="rm-petal" style="left:75%;animation-duration:11.8s;animation-delay:5.0s;width:9px;height:6px"></span>
+    <span class="rm-petal" style="left:12%;animation-duration:13.2s;animation-delay:6.4s"></span>
+    <span class="rm-petal" style="left:54%;animation-duration:10.9s;animation-delay:7.1s;width:11px;height:7px"></span>
+    <span class="rm-heart" style="left:14%;animation-duration:7.6s;animation-delay:0.4s">♥</span>
+    <span class="rm-heart" style="left:82%;animation-duration:8.4s;animation-delay:2.6s;font-size:13px">♥</span>
+    <span class="rm-heart" style="left:26%;animation-duration:9.2s;animation-delay:4.5s;font-size:11px">♥</span>
+    <span class="rm-heart" style="left:71%;animation-duration:7.8s;animation-delay:1.7s;font-size:14px">♥</span>
+  </div>
+  <div id="vignette"></div>
+  <div id="speedFx"></div>
+  <div id="loading" class="coast">
+    <div class="islandArt" aria-hidden="true"><svg viewBox="0 0 400 730" preserveAspectRatio="xMidYMid slice"
+        xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <g id="frondLoad">
+            <path d="M0 0Q108-70 212 11Q108-64 0 6Z" />
+            <path d="M6.4 -4.1q21 4 23 22q-7 -14 -29 -22" />
+            <path d="M12.8 -7.9q20 4 20 20q-6 -13 -24 -20" />
+            <path d="M19.3 -11.5q20 4 35 35q-11 -23 -39 -35" />
+            <path d="M25.7 -14.8q19 4 39 40q-13 -26 -42 -40" />
+            <path d="M32.1 -17.7q19 4 31 32q-10 -21 -36 -32" />
+            <path d="M38.5 -20.5q18 4 47 50q-16 -33 -50 -50" />
+            <path d="M45.0 -22.9q18 4 55 60q-19 -39 -59 -60" />
+            <path d="M51.4 -25.1q18 4 50 55q-18 -36 -55 -55" />
+            <path d="M57.8 -27.0q17 4 51 57q-18 -37 -54 -57" />
+            <path d="M64.2 -28.6q17 4 48 56q-18 -36 -54 -56" />
+            <path d="M70.7 -29.9q16 4 48 56q-18 -37 -54 -56" />
+            <path d="M77.1 -30.9q16 4 51 61q-20 -40 -54 -61" />
+            <path d="M83.5 -31.7q15 4 51 63q-20 -41 -54 -63" />
+            <path d="M89.9 -32.2q15 4 50 63q-20 -41 -55 -63" />
+            <path d="M96.4 -32.4q15 4 51 66q-21 -43 -56 -66" />
+            <path d="M102.8 -32.4q14 4 41 53q-17 -35 -46 -53" />
+            <path d="M109.2 -32.0q14 4 59 80q-25 -52 -64 -80" />
+            <path d="M115.6 -31.4q13 4 46 64q-21 -42 -52 -64" />
+            <path d="M122.1 -30.6q13 4 38 54q-17 -35 -43 -54" />
+            <path d="M128.5 -29.4q13 4 40 59q-19 -38 -44 -59" />
+            <path d="M134.9 -27.9q12 4 49 74q-24 -48 -53 -74" />
+            <path d="M141.3 -26.2q12 4 50 77q-25 -50 -55 -77" />
+            <path d="M147.8 -24.2q11 4 28 45q-14 -29 -33 -45" />
+            <path d="M154.2 -22.0q11 4 41 66q-21 -43 -46 -66" />
+            <path d="M160.6 -19.4q10 4 33 56q-18 -36 -38 -56" />
+            <path d="M167.0 -16.6q10 4 30 51q-16 -33 -34 -51" />
+            <path d="M173.5 -13.5q10 4 29 53q-17 -34 -33 -53" />
+            <path d="M179.9 -10.1q9 4 18 33q-10 -21 -21 -33" />
+            <path d="M186.3 -6.4q9 4 23 43q-14 -28 -28 -43" />
+            <path d="M192.7 -2.5q8 4 14 27q-9 -18 -17 -27" />
+            <path d="M199.2 1.7q8 4 14 29q-9 -19 -18 -29" />
+          </g>
+        </defs>
+        <g transform="translate(-44 530) scale(1.28 1.28)" fill="#139bb637">
+          <use href="#frondLoad" transform="rotate(-75) scale(1.07 .95)" />
+          <use href="#frondLoad" transform="rotate(-44) scale(0.84 .95)" />
+          <use href="#frondLoad" transform="rotate(-18) scale(0.97 .95)" />
+          <use href="#frondLoad" transform="rotate(8) scale(1.12 .95)" />
+          <use href="#frondLoad" transform="rotate(37) scale(0.90 .95)" />
+          <use href="#frondLoad" transform="rotate(64) scale(1.00 .95)" />
+        </g>
+        <g transform="translate(437 592) scale(-1.24 1.24)" fill="#0762954d">
+          <use href="#frondLoad" transform="rotate(-75) scale(0.74 .95)" />
+          <use href="#frondLoad" transform="rotate(-44) scale(0.76 .95)" />
+          <use href="#frondLoad" transform="rotate(-18) scale(1.11 .95)" />
+          <use href="#frondLoad" transform="rotate(8) scale(0.68 .95)" />
+          <use href="#frondLoad" transform="rotate(37) scale(0.86 .95)" />
+          <use href="#frondLoad" transform="rotate(64) scale(0.73 .95)" />
+        </g>
+        <g transform="translate(37 759) scale(0.99 0.99)" fill="#0876a94d">
+          <use href="#frondLoad" transform="rotate(-75) scale(1.02 .95)" />
+          <use href="#frondLoad" transform="rotate(-44) scale(0.91 .95)" />
+          <use href="#frondLoad" transform="rotate(-18) scale(1.07 .95)" />
+          <use href="#frondLoad" transform="rotate(8) scale(0.78 .95)" />
+          <use href="#frondLoad" transform="rotate(37) scale(0.97 .95)" />
+          <use href="#frondLoad" transform="rotate(64) scale(0.83 .95)" />
+        </g>
+        <g transform="translate(-24 35) scale(0.64 0.64)" fill="#358fa326">
+          <use href="#frondLoad" transform="rotate(-75) scale(1.13 .95)" />
+          <use href="#frondLoad" transform="rotate(-44) scale(1.04 .95)" />
+          <use href="#frondLoad" transform="rotate(-18) scale(0.97 .95)" />
+          <use href="#frondLoad" transform="rotate(8) scale(0.83 .95)" />
+          <use href="#frondLoad" transform="rotate(37) scale(0.83 .95)" />
+          <use href="#frondLoad" transform="rotate(64) scale(0.69 .95)" />
+        </g>
+        <g transform="translate(400 810) scale(-1.8 1.8)" fill="#0862875c">
+          <use href="#frondLoad" transform="rotate(-75) scale(0.74 .95)" />
+          <use href="#frondLoad" transform="rotate(-44) scale(0.70 .95)" />
+          <use href="#frondLoad" transform="rotate(-18) scale(1.05 .95)" />
+          <use href="#frondLoad" transform="rotate(8) scale(0.78 .95)" />
+          <use href="#frondLoad" transform="rotate(37) scale(0.95 .95)" />
+          <use href="#frondLoad" transform="rotate(64) scale(1.06 .95)" />
+        </g>
+      </svg></div>
+    <div class="sundisc"></div>
+    <svg class="emblem" role="img" aria-label="Campus Drive, IISER Bhopal" viewBox="0 0 336 215"
+      xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <path id="blockLoad" fill-rule="evenodd" d="M21 22h32v27H35V37h-9v40h9V63h18v29H17l-9-9V33z
+ M61 22h43l4 70H90l-1-15H77l-1 15H57zM79 37l-1 25h10l-1-25z
+ M113 22h22l9 30 8-30h22v70h-17V55l-9 30h-9l-9-30v37h-17z
+ M180 22h36l10 9v31l-9 9h-19v21h-18zM198 37v19h10V37z
+ M232 22h18v54h10V22h18v61l-9 9h-28l-9-9z
+ M293 22h35v24h-17v-9h-10v10l27 10v26l-9 9h-35V67h17v10h10V66l-27-10V31z" />
+        <path id="flowLoad" d="M55 111C85 75 161 62 146 106C137 137 51 179 47 152C46 143 66 130 85 128M103 89Q85 114 66 157
+  M113 150L141 113Q131 135 167 113L151 137Q142 158 183 118L191 109Q152 162 205 122L217 106Q191 150 214 134C232 122 236 101 228 104C226 108 232 118 247 111
+  M239 124Q264 119 269 106C274 93 249 104 241 119C226 148 264 128 291 106
+  M85 174Q185 143 298 140Q275 144 265 151" />
+        <path id="dotLoad" d="M198 92l5-6" />
+      </defs>
+      <g transform="translate(4 2) skewY(-2)" stroke-linejoin="round" stroke="#101428">
+        <use href="#blockLoad" y="5" stroke-width="11" fill="#17122e" />
+        <use href="#blockLoad" stroke-width="10" fill="#fff" />
+        <use href="#blockLoad" stroke="none" fill="#fffef4" />
+      </g>
+      <g transform="translate(-1 2) skewY(-2)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <g stroke="#161128" stroke-width="19">
+          <use href="#flowLoad" y="3" />
+          <use href="#flowLoad" />
+          <use href="#dotLoad" />
+        </g>
+        <g stroke="#ff53a5" stroke-width="9">
+          <use href="#flowLoad" />
+          <use href="#dotLoad" />
+        </g>
+        <path d="M68 98Q111 67 139 80M92 169Q167 146 257 142" stroke="#ffd1df" stroke-width="2" />
+      </g>
+      <g transform="translate(70 179) skewX(-8) rotate(-2)">
+        <path fill="#16233b" d="M0 3h200v26H0z" />
+        <path fill="#ffda79" d="M0 0h200v25H0z" />
+        <text x="100" y="17.6" fill="#151429" text-anchor="middle" font-size="14"
+          font-family="Arial Black,Arial,sans-serif" font-weight="1000" letter-spacing="3" textLength="163"
+          lengthAdjust="spacingAndGlyphs">IISER BHOPAL</text>
+      </g>
+    </svg>
+    <div class="loadStroke"><i></i></div>
+    <div id="loadstate" role="status">Building Bhouri campus…</div>
+  </div>
+  <section id="home" class="hidden">
+    <aside class="coast rail" aria-label="Main menu">
+      <div class="islandArt" aria-hidden="true"><svg viewBox="0 0 400 730" preserveAspectRatio="xMidYMid slice"
+          xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <g id="frondStart">
+              <path d="M0 0Q108-70 212 11Q108-64 0 6Z" />
+              <path d="M6.4 -4.1q21 4 23 22q-7 -14 -29 -22" />
+              <path d="M12.8 -7.9q20 4 20 20q-6 -13 -24 -20" />
+              <path d="M19.3 -11.5q20 4 35 35q-11 -23 -39 -35" />
+              <path d="M25.7 -14.8q19 4 39 40q-13 -26 -42 -40" />
+              <path d="M32.1 -17.7q19 4 31 32q-10 -21 -36 -32" />
+              <path d="M38.5 -20.5q18 4 47 50q-16 -33 -50 -50" />
+              <path d="M45.0 -22.9q18 4 55 60q-19 -39 -59 -60" />
+              <path d="M51.4 -25.1q18 4 50 55q-18 -36 -55 -55" />
+              <path d="M57.8 -27.0q17 4 51 57q-18 -37 -54 -57" />
+              <path d="M64.2 -28.6q17 4 48 56q-18 -36 -54 -56" />
+              <path d="M70.7 -29.9q16 4 48 56q-18 -37 -54 -56" />
+              <path d="M77.1 -30.9q16 4 51 61q-20 -40 -54 -61" />
+              <path d="M83.5 -31.7q15 4 51 63q-20 -41 -54 -63" />
+              <path d="M89.9 -32.2q15 4 50 63q-20 -41 -55 -63" />
+              <path d="M96.4 -32.4q15 4 51 66q-21 -43 -56 -66" />
+              <path d="M102.8 -32.4q14 4 41 53q-17 -35 -46 -53" />
+              <path d="M109.2 -32.0q14 4 59 80q-25 -52 -64 -80" />
+              <path d="M115.6 -31.4q13 4 46 64q-21 -42 -52 -64" />
+              <path d="M122.1 -30.6q13 4 38 54q-17 -35 -43 -54" />
+              <path d="M128.5 -29.4q13 4 40 59q-19 -38 -44 -59" />
+              <path d="M134.9 -27.9q12 4 49 74q-24 -48 -53 -74" />
+              <path d="M141.3 -26.2q12 4 50 77q-25 -50 -55 -77" />
+              <path d="M147.8 -24.2q11 4 28 45q-14 -29 -33 -45" />
+              <path d="M154.2 -22.0q11 4 41 66q-21 -43 -46 -66" />
+              <path d="M160.6 -19.4q10 4 33 56q-18 -36 -38 -56" />
+              <path d="M167.0 -16.6q10 4 30 51q-16 -33 -34 -51" />
+              <path d="M173.5 -13.5q10 4 29 53q-17 -34 -33 -53" />
+              <path d="M179.9 -10.1q9 4 18 33q-10 -21 -21 -33" />
+              <path d="M186.3 -6.4q9 4 23 43q-14 -28 -28 -43" />
+              <path d="M192.7 -2.5q8 4 14 27q-9 -18 -17 -27" />
+              <path d="M199.2 1.7q8 4 14 29q-9 -19 -18 -29" />
+            </g>
+          </defs>
+          <g transform="translate(-44 530) scale(1.28 1.28)" fill="#139bb637">
+            <use href="#frondStart" transform="rotate(-75) scale(1.07 .95)" />
+            <use href="#frondStart" transform="rotate(-44) scale(0.84 .95)" />
+            <use href="#frondStart" transform="rotate(-18) scale(0.97 .95)" />
+            <use href="#frondStart" transform="rotate(8) scale(1.12 .95)" />
+            <use href="#frondStart" transform="rotate(37) scale(0.90 .95)" />
+            <use href="#frondStart" transform="rotate(64) scale(1.00 .95)" />
+          </g>
+          <g transform="translate(437 592) scale(-1.24 1.24)" fill="#0762954d">
+            <use href="#frondStart" transform="rotate(-75) scale(0.74 .95)" />
+            <use href="#frondStart" transform="rotate(-44) scale(0.76 .95)" />
+            <use href="#frondStart" transform="rotate(-18) scale(1.11 .95)" />
+            <use href="#frondStart" transform="rotate(8) scale(0.68 .95)" />
+            <use href="#frondStart" transform="rotate(37) scale(0.86 .95)" />
+            <use href="#frondStart" transform="rotate(64) scale(0.73 .95)" />
+          </g>
+          <g transform="translate(37 759) scale(0.99 0.99)" fill="#0876a94d">
+            <use href="#frondStart" transform="rotate(-75) scale(1.02 .95)" />
+            <use href="#frondStart" transform="rotate(-44) scale(0.91 .95)" />
+            <use href="#frondStart" transform="rotate(-18) scale(1.07 .95)" />
+            <use href="#frondStart" transform="rotate(8) scale(0.78 .95)" />
+            <use href="#frondStart" transform="rotate(37) scale(0.97 .95)" />
+            <use href="#frondStart" transform="rotate(64) scale(0.83 .95)" />
+          </g>
+          <g transform="translate(-24 35) scale(0.64 0.64)" fill="#358fa326">
+            <use href="#frondStart" transform="rotate(-75) scale(1.13 .95)" />
+            <use href="#frondStart" transform="rotate(-44) scale(1.04 .95)" />
+            <use href="#frondStart" transform="rotate(-18) scale(0.97 .95)" />
+            <use href="#frondStart" transform="rotate(8) scale(0.83 .95)" />
+            <use href="#frondStart" transform="rotate(37) scale(0.83 .95)" />
+            <use href="#frondStart" transform="rotate(64) scale(0.69 .95)" />
+          </g>
+          <g transform="translate(400 810) scale(-1.8 1.8)" fill="#0862875c">
+            <use href="#frondStart" transform="rotate(-75) scale(0.74 .95)" />
+            <use href="#frondStart" transform="rotate(-44) scale(0.70 .95)" />
+            <use href="#frondStart" transform="rotate(-18) scale(1.05 .95)" />
+            <use href="#frondStart" transform="rotate(8) scale(0.78 .95)" />
+            <use href="#frondStart" transform="rotate(37) scale(0.95 .95)" />
+            <use href="#frondStart" transform="rotate(64) scale(1.06 .95)" />
+          </g>
+        </svg></div>
+      <svg class="emblem" role="img" aria-label="Campus Drive, IISER Bhopal" viewBox="0 0 336 215"
+        xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <path id="blockStart" fill-rule="evenodd" d="M21 22h32v27H35V37h-9v40h9V63h18v29H17l-9-9V33z
+ M61 22h43l4 70H90l-1-15H77l-1 15H57zM79 37l-1 25h10l-1-25z
+ M113 22h22l9 30 8-30h22v70h-17V55l-9 30h-9l-9-30v37h-17z
+ M180 22h36l10 9v31l-9 9h-19v21h-18zM198 37v19h10V37z
+ M232 22h18v54h10V22h18v61l-9 9h-28l-9-9z
+ M293 22h35v24h-17v-9h-10v10l27 10v26l-9 9h-35V67h17v10h10V66l-27-10V31z" />
+          <path id="flowStart" d="M55 111C85 75 161 62 146 106C137 137 51 179 47 152C46 143 66 130 85 128M103 89Q85 114 66 157
+  M113 150L141 113Q131 135 167 113L151 137Q142 158 183 118L191 109Q152 162 205 122L217 106Q191 150 214 134C232 122 236 101 228 104C226 108 232 118 247 111
+  M239 124Q264 119 269 106C274 93 249 104 241 119C226 148 264 128 291 106
+  M85 174Q185 143 298 140Q275 144 265 151" />
+          <path id="dotStart" d="M198 92l5-6" />
+        </defs>
+        <g transform="translate(4 2) skewY(-2)" stroke-linejoin="round" stroke="#101428">
+          <use href="#blockStart" y="5" stroke-width="11" fill="#17122e" />
+          <use href="#blockStart" stroke-width="10" fill="#fff" />
+          <use href="#blockStart" stroke="none" fill="#fffef4" />
+        </g>
+        <g transform="translate(-1 2) skewY(-2)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <g stroke="#161128" stroke-width="19">
+            <use href="#flowStart" y="3" />
+            <use href="#flowStart" />
+            <use href="#dotStart" />
+          </g>
+          <g stroke="#ff53a5" stroke-width="9">
+            <use href="#flowStart" />
+            <use href="#dotStart" />
+          </g>
+          <path d="M68 98Q111 67 139 80M92 169Q167 146 257 142" stroke="#ffd1df" stroke-width="2" />
+        </g>
+        <g transform="translate(70 179) skewX(-8) rotate(-2)">
+          <path fill="#16233b" d="M0 3h200v26H0z" />
+          <path fill="#ffda79" d="M0 0h200v25H0z" />
+          <text x="100" y="17.6" fill="#151429" text-anchor="middle" font-size="14"
+            font-family="Arial Black,Arial,sans-serif" font-weight="1000" letter-spacing="3" textLength="163"
+            lengthAdjust="spacingAndGlyphs">IISER BHOPAL</text>
+        </g>
+      </svg>
+      <nav class="navlist">
+        <button id="start" class="chosen">Start drive</button>
+        <button id="browseMap" title="Campus map (M)">Map</button>
+        <button id="views" title="Campus views (B)">Campus views</button>
+        <button class="gear">Settings</button>
+        <button class="how">Controls</button>
+        <button id="creditsRun" class="how"><span>Credits &amp; Donate</span><small>Scan QR · Support the ride</small></button>
+      </nav>
+      <div class="edition">IISER Bhopal &nbsp;•&nbsp; Bhouri 2.8.0 preview · Campus Life</div>
+    </aside>
+    <div class="forecourt">
+      <div class="sunbar">
+        <div class="paint-row" role="group" aria-label="Vehicle paint"> <button class="swatch selected" data-paint="0"
+            style="background:linear-gradient(135deg,#e73322 50%,#ffbe2e 50%)" title="Bhouri Red"
+            aria-label="Bhouri Red"></button>
+          <button class="swatch" data-paint="1" style="background:linear-gradient(135deg,#1d6bb8 50%,#ffd84d 50%)"
+            title="IISER Blue" aria-label="IISER Blue"></button>
+          <button class="swatch" data-paint="2" style="background:linear-gradient(135deg,#1f8d6c 50%,#b2f8dc 50%)"
+            title="Emerald Eco" aria-label="Emerald Eco"></button>
+          <button class="swatch" data-paint="3" style="background:linear-gradient(135deg,#f0a512 50%,#1f333c 50%)"
+            title="Solar Gold" aria-label="Solar Gold"></button>
+          <button class="swatch" data-paint="4" style="background:linear-gradient(135deg,#31424e 50%,#5df2c8 50%)"
+            title="Stealth Slate" aria-label="Stealth Slate"></button>
+        </div>
+        <button class="ico tod-btn" title="Change lighting (L)" aria-label="Change lighting"></button>
+        <button class="ico audio" title="Toggle sound" aria-label="Toggle sound"></button>
+      </div>
+      <div class="modeLine">
+        <div id="modes" role="group" aria-label="Driving mode">
+          <button data-mode="1">Free roam</button>
+          <button data-mode="0">Endurance</button>
+          <button data-mode="2">Shuttle</button>
+          <button data-mode="3">Time trial</button>
+        </div>
+        <p id="brief"></p>
+        <div id="record"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hud" class="hidden">
+    <div class="topleft">
+      <button id="miniBtn" aria-label="Open interactive campus map">
+        <span class="mini-n">N</span>
+        <canvas id="mini" width="350" height="350"></canvas>
+        <i data-icon="expand"></i>
+      </button>
+      <div id="districtWrap">
+        <span id="zoneBadge"></span>
+        <div id="district">IISER Bhopal</div>
+      </div>
+      <div id="gradeReadout" class="hidden"><span id="relHeight"></span><span id="localGrade"></span></div>
+    </div>
+
+    <div class="topcenter">
+      <div id="streak"></div>
+      <div id="compass" aria-hidden="true">
+        <div id="compassTrack"></div>
+        <div id="compassNav" class="hidden"></div>
+        <div id="compassCenter"></div>
+      </div>
+      <div id="goal"></div>
+    </div>
+
+    <div id="nowPlaying" class="hidden" role="status"></div>
+    <div id="radioBar" class="station-strip hidden">
+      <span id="miniStation"></span>
+      <button id="miniPrev" aria-label="Previous track">‹</button>
+      <button id="miniPause">Pause</button>
+      <button id="miniNext" aria-label="Next track">›</button>
+    </div>
+    <div class="tools">
+      <button class="ico round" id="radioButton" aria-controls="radioBar" aria-expanded="false" title="Campus radio" aria-label="Campus radio">♫</button>
+      <button class="ico tod-btn" id="todBtn" title="Lighting cycle (L)" aria-label="Cycle lighting"></button>
+      <button class="ico" id="lightsBtn" data-icon="bulb" title="Headlights: Auto / On / High / Off (U)"
+        aria-label="Toggle headlights"><span class="key-dot">U</span></button>
+      <button class="ico round" id="hornHudBtn" data-icon="horn" title="Horn (H)" aria-label="Honk horn"><span
+          class="key-dot">H</span></button>
+      <button class="ico round" id="cam" data-icon="cam" title="Camera view (C)" aria-label="Change camera"><span
+          class="key-dot">C</span></button>
+      <button class="ico round" id="aerialBtn" data-icon="aerial" title="Aerial view (V)" aria-label="Aerial view"><span
+          class="key-dot">V</span></button>
+      <button class="ico round" id="viewsHudBtn" data-icon="eye" title="Campus views (B)"
+        aria-label="Campus views"><span class="key-dot">B</span></button>
+      <button class="ico round" id="mapBtn" data-icon="map" title="Campus map (M)" aria-label="Open map"><span
+          class="key-dot">M</span></button>
+      <button class="ico round" id="pauseBtn" data-icon="pause" title="Pause (Esc)" aria-label="Pause"></button>
+    </div>
+
+    <div id="navPointer"></div>
+    <div id="message"></div>
+
+    <div id="panel">
+      <div class="dial">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <defs>
+            <linearGradient id="spdGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#55f7ec" />
+              <stop offset="55%" stop-color="#ffc070" />
+              <stop offset="100%" stop-color="#ff529a" />
+            </linearGradient>
+          </defs>
+          <path d="M 22 92 A 46 46 0 1 1 98 92" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="8.5"
+            stroke-linecap="round" />
+          <path id="spdArc" d="M 22 92 A 46 46 0 1 1 98 92" fill="none" stroke="url(#spdGrad)" stroke-width="8.5"
+            stroke-linecap="round" stroke-dasharray="212" stroke-dashoffset="212" />
+        </svg>
+        <div class="dial-center">
+          <span id="speed">00</span>
+          <span class="dial-unit">KM/H</span>
+        </div>
+      </div>
+      <div class="cluster-right">
+        <div class="cluster-top">
+          <span id="driveGear">D</span>
+          <div class="info">
+            <b id="roadName">ASPHALT</b>
+            <strong id="meters">0 m</strong>
+          </div>
+        </div>
+        <div id="energy">
+          <span data-icon="battery"></span>
+          <div class="gauge"><b id="powerFill"></b></div>
+          <strong id="charge">100%</strong>
+        </div>
+        <div id="boostRow">
+          <span data-icon="bolt"></span>
+          <div class="gauge"><b id="boostFill"></b></div>
+          <strong id="boostTxt">100%</strong>
+        </div>
+        <div class="status-dots">
+          <span class="s-pill" id="lightPill">AUTO</span>
+          <span class="s-pill" id="todPill">DAY</span>
+          <span class="s-pill" id="lampPill">0 LAMPS</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="finder"></div>
+    <div id="hint"></div>
+    <div id="impact"></div>
+
+    <div id="pads">
+      <div class="steering">
+        <button data-key="left" aria-label="Steer Left"><i data-icon="left"></i></button>
+        <button data-key="right" aria-label="Steer Right"><i data-icon="right"></i></button>
+      </div>
+      <div class="pedals">
+        <button data-key="reverse" aria-label="Brake and Reverse"><b></b><span>REV / BRK</span></button>
+        <button data-key="boost" aria-label="Boost"><i data-icon="bolt"></i><span>BOOST</span></button>
+        <button id="goPedal" data-key="gas" aria-label="Accelerate"><b></b><span id="goLabel">GO</span></button>
+      </div>
+      <div class="aux">
+        <button id="stepBtn" aria-label="Exit or enter vehicle">Walk</button>
+        <button data-key="reset" data-icon="reset" aria-label="Hold to recover"></button>
+        <button id="hornBtn" data-icon="horn" aria-label="Horn"></button>
+      </div>
+      <div id="joyZone" aria-label="Walk joystick">
+        <div id="joyBase">
+          <div id="joyKnob"></div>
+        </div>
+      </div>
+      <div id="footActions" aria-label="Walking controls">
+        <button id="footReturnBtn" data-key="reset" data-icon="reset" aria-label="Hold to recover"></button>
+        <button id="footSitBtn" aria-label="Sit or stand"><span id="footSitLbl">SIT</span></button>
+        <button id="footRunBtn" data-key="boost" aria-label="Hold to run"><i
+            data-icon="bolt"></i><span>RUN</span></button>
+        <button id="footJumpBtn" data-key="brake" aria-label="Jump"><span>JUMP</span></button>
+        <button id="footActBtn" aria-label="Enter vehicle or climb ladder"><span id="footActLbl">ENTER</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="modal" class="hidden">
+    <div id="pauseDeck">
+      <aside class="coast rail" aria-label="Pause menu">
+        <div class="islandArt" aria-hidden="true"><svg viewBox="0 0 400 730" preserveAspectRatio="xMidYMid slice"
+            xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <g id="frondBreak">
+                <path d="M0 0Q108-70 212 11Q108-64 0 6Z" />
+                <path d="M6.4 -4.1q21 4 23 22q-7 -14 -29 -22" />
+                <path d="M12.8 -7.9q20 4 20 20q-6 -13 -24 -20" />
+                <path d="M19.3 -11.5q20 4 35 35q-11 -23 -39 -35" />
+                <path d="M25.7 -14.8q19 4 39 40q-13 -26 -42 -40" />
+                <path d="M32.1 -17.7q19 4 31 32q-10 -21 -36 -32" />
+                <path d="M38.5 -20.5q18 4 47 50q-16 -33 -50 -50" />
+                <path d="M45.0 -22.9q18 4 55 60q-19 -39 -59 -60" />
+                <path d="M51.4 -25.1q18 4 50 55q-18 -36 -55 -55" />
+                <path d="M57.8 -27.0q17 4 51 57q-18 -37 -54 -57" />
+                <path d="M64.2 -28.6q17 4 48 56q-18 -36 -54 -56" />
+                <path d="M70.7 -29.9q16 4 48 56q-18 -37 -54 -56" />
+                <path d="M77.1 -30.9q16 4 51 61q-20 -40 -54 -61" />
+                <path d="M83.5 -31.7q15 4 51 63q-20 -41 -54 -63" />
+                <path d="M89.9 -32.2q15 4 50 63q-20 -41 -55 -63" />
+                <path d="M96.4 -32.4q15 4 51 66q-21 -43 -56 -66" />
+                <path d="M102.8 -32.4q14 4 41 53q-17 -35 -46 -53" />
+                <path d="M109.2 -32.0q14 4 59 80q-25 -52 -64 -80" />
+                <path d="M115.6 -31.4q13 4 46 64q-21 -42 -52 -64" />
+                <path d="M122.1 -30.6q13 4 38 54q-17 -35 -43 -54" />
+                <path d="M128.5 -29.4q13 4 40 59q-19 -38 -44 -59" />
+                <path d="M134.9 -27.9q12 4 49 74q-24 -48 -53 -74" />
+                <path d="M141.3 -26.2q12 4 50 77q-25 -50 -55 -77" />
+                <path d="M147.8 -24.2q11 4 28 45q-14 -29 -33 -45" />
+                <path d="M154.2 -22.0q11 4 41 66q-21 -43 -46 -66" />
+                <path d="M160.6 -19.4q10 4 33 56q-18 -36 -38 -56" />
+                <path d="M167.0 -16.6q10 4 30 51q-16 -33 -34 -51" />
+                <path d="M173.5 -13.5q10 4 29 53q-17 -34 -33 -53" />
+                <path d="M179.9 -10.1q9 4 18 33q-10 -21 -21 -33" />
+                <path d="M186.3 -6.4q9 4 23 43q-14 -28 -28 -43" />
+                <path d="M192.7 -2.5q8 4 14 27q-9 -18 -17 -27" />
+                <path d="M199.2 1.7q8 4 14 29q-9 -19 -18 -29" />
+              </g>
+            </defs>
+            <g transform="translate(-44 530) scale(1.28 1.28)" fill="#139bb637">
+              <use href="#frondBreak" transform="rotate(-75) scale(1.07 .95)" />
+              <use href="#frondBreak" transform="rotate(-44) scale(0.84 .95)" />
+              <use href="#frondBreak" transform="rotate(-18) scale(0.97 .95)" />
+              <use href="#frondBreak" transform="rotate(8) scale(1.12 .95)" />
+              <use href="#frondBreak" transform="rotate(37) scale(0.90 .95)" />
+              <use href="#frondBreak" transform="rotate(64) scale(1.00 .95)" />
+            </g>
+            <g transform="translate(437 592) scale(-1.24 1.24)" fill="#0762954d">
+              <use href="#frondBreak" transform="rotate(-75) scale(0.74 .95)" />
+              <use href="#frondBreak" transform="rotate(-44) scale(0.76 .95)" />
+              <use href="#frondBreak" transform="rotate(-18) scale(1.11 .95)" />
+              <use href="#frondBreak" transform="rotate(8) scale(0.68 .95)" />
+              <use href="#frondBreak" transform="rotate(37) scale(0.86 .95)" />
+              <use href="#frondBreak" transform="rotate(64) scale(0.73 .95)" />
+            </g>
+            <g transform="translate(37 759) scale(0.99 0.99)" fill="#0876a94d">
+              <use href="#frondBreak" transform="rotate(-75) scale(1.02 .95)" />
+              <use href="#frondBreak" transform="rotate(-44) scale(0.91 .95)" />
+              <use href="#frondBreak" transform="rotate(-18) scale(1.07 .95)" />
+              <use href="#frondBreak" transform="rotate(8) scale(0.78 .95)" />
+              <use href="#frondBreak" transform="rotate(37) scale(0.97 .95)" />
+              <use href="#frondBreak" transform="rotate(64) scale(0.83 .95)" />
+            </g>
+            <g transform="translate(-24 35) scale(0.64 0.64)" fill="#358fa326">
+              <use href="#frondBreak" transform="rotate(-75) scale(1.13 .95)" />
+              <use href="#frondBreak" transform="rotate(-44) scale(1.04 .95)" />
+              <use href="#frondBreak" transform="rotate(-18) scale(0.97 .95)" />
+              <use href="#frondBreak" transform="rotate(8) scale(0.83 .95)" />
+              <use href="#frondBreak" transform="rotate(37) scale(0.83 .95)" />
+              <use href="#frondBreak" transform="rotate(64) scale(0.69 .95)" />
+            </g>
+            <g transform="translate(400 810) scale(-1.8 1.8)" fill="#0862875c">
+              <use href="#frondBreak" transform="rotate(-75) scale(0.74 .95)" />
+              <use href="#frondBreak" transform="rotate(-44) scale(0.70 .95)" />
+              <use href="#frondBreak" transform="rotate(-18) scale(1.05 .95)" />
+              <use href="#frondBreak" transform="rotate(8) scale(0.78 .95)" />
+              <use href="#frondBreak" transform="rotate(37) scale(0.95 .95)" />
+              <use href="#frondBreak" transform="rotate(64) scale(1.06 .95)" />
+            </g>
+          </svg></div>
+        <svg class="emblem" role="img" aria-label="Campus Drive, IISER Bhopal" viewBox="0 0 336 215"
+          xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <path id="blockBreak" fill-rule="evenodd" d="M21 22h32v27H35V37h-9v40h9V63h18v29H17l-9-9V33z
+ M61 22h43l4 70H90l-1-15H77l-1 15H57zM79 37l-1 25h10l-1-25z
+ M113 22h22l9 30 8-30h22v70h-17V55l-9 30h-9l-9-30v37h-17z
+ M180 22h36l10 9v31l-9 9h-19v21h-18zM198 37v19h10V37z
+ M232 22h18v54h10V22h18v61l-9 9h-28l-9-9z
+ M293 22h35v24h-17v-9h-10v10l27 10v26l-9 9h-35V67h17v10h10V66l-27-10V31z" />
+            <path id="flowBreak" d="M55 111C85 75 161 62 146 106C137 137 51 179 47 152C46 143 66 130 85 128M103 89Q85 114 66 157
+  M113 150L141 113Q131 135 167 113L151 137Q142 158 183 118L191 109Q152 162 205 122L217 106Q191 150 214 134C232 122 236 101 228 104C226 108 232 118 247 111
+  M239 124Q264 119 269 106C274 93 249 104 241 119C226 148 264 128 291 106
+  M85 174Q185 143 298 140Q275 144 265 151" />
+            <path id="dotBreak" d="M198 92l5-6" />
+          </defs>
+          <g transform="translate(4 2) skewY(-2)" stroke-linejoin="round" stroke="#101428">
+            <use href="#blockBreak" y="5" stroke-width="11" fill="#17122e" />
+            <use href="#blockBreak" stroke-width="10" fill="#fff" />
+            <use href="#blockBreak" stroke="none" fill="#fffef4" />
+          </g>
+          <g transform="translate(-1 2) skewY(-2)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+            <g stroke="#161128" stroke-width="19">
+              <use href="#flowBreak" y="3" />
+              <use href="#flowBreak" />
+              <use href="#dotBreak" />
+            </g>
+            <g stroke="#ff53a5" stroke-width="9">
+              <use href="#flowBreak" />
+              <use href="#dotBreak" />
+            </g>
+            <path d="M68 98Q111 67 139 80M92 169Q167 146 257 142" stroke="#ffd1df" stroke-width="2" />
+          </g>
+          <g transform="translate(70 179) skewX(-8) rotate(-2)">
+            <path fill="#16233b" d="M0 3h200v26H0z" />
+            <path fill="#ffda79" d="M0 0h200v25H0z" />
+            <text x="100" y="17.6" fill="#151429" text-anchor="middle" font-size="14"
+              font-family="Arial Black,Arial,sans-serif" font-weight="1000" letter-spacing="3" textLength="163"
+              lengthAdjust="spacingAndGlyphs">IISER BHOPAL</text>
+          </g>
+        </svg>
+        <nav class="navlist">
+          <button id="continueRun" class="chosen">Resume</button>
+          <button id="mapRun">Map</button>
+          <button id="statsRun">Stats</button>
+          <button id="optionsRun">Settings</button>
+          <button id="helpRun">Controls</button>
+          <button id="restartRun">Restart</button>
+          <button id="quitRun">Main menu</button>
+        </nav>
+        <div class="edition">IISER Bhopal &nbsp;•&nbsp; Bhouri 2.8.0 preview · Campus Life</div>
+      </aside>
+      <button id="plaza" title="Open campus map (M)" aria-label="Open interactive map">
+        <canvas id="pausePlan"></canvas>
+        <span id="pauseTop"><i></i> Paused &nbsp; / &nbsp; <b id="pauseMode"></b></span>
+        <span class="cardinal">N</span>
+        <strong id="pauseLocation"></strong>
+        <span id="openMap">Open map <kbd>M</kbd></span>
+      </button>
+    </div>
+    <div id="sheet">
+      <div class="kicker" id="sheetTag"></div>
+      <h2 id="sheetTitle"></h2>
+      <div id="sheetBody"></div>
+      <div id="actions"></div>
+    </div>
+  </section>
+
+  <section id="atlas" class="hidden">
+    <div id="mapShell" class="mapBox">
+      <div class="mapTitle">
+        <div class="map-brand">
+          <h2>IISER Bhopal</h2>
+        </div>
+        <div class="mapBar">
+          <input id="mapSearch" type="text" placeholder="Search campus…" aria-label="Search campus landmarks"
+            autocomplete="off">
+          <button id="mobileFilterToggle" aria-expanded="false" aria-controls="mapFilters">Filters</button>
+          <select id="landmarks" aria-label="Find a campus landmark">
+            <option value="">Choose a landmark</option>
+          </select>
+          <button id="driveTo">Drive here</button>
+          <button id="aerialTour" title="See this location from above">Aerial view</button>
+          <button id="clearPin">Clear pin</button>
+          <button id="closeMap" class="ico round" data-icon="x" aria-label="Close map"></button>
+        </div>
+      </div>
+      <div id="mapFilters" class="mob-collapsed">
+        <div class="filter-chips" id="zoneChips">
+          <button class="chip selected" data-cat="all">All</button>
+          <button class="chip" data-cat="academic">Academic (A)</button>
+          <button class="chip" data-cat="hostel">Hostels &amp; Mess (B)</button>
+          <button class="chip" data-cat="sports">Sports (C)</button>
+          <button class="chip" data-cat="amenity">Amenities (D)</button>
+          <button class="chip" data-cat="infra">Services &amp; Gates (E/F)</button>
+        </div>
+      </div>
+      <div id="mapFrame">
+        <canvas id="plan"></canvas>
+        <div id="mapQuick" role="group" aria-label="Jump to area">
+          <button id="exactPin" aria-pressed="false" title="Select a precise point on the map">Exact pin</button>
+          <button id="quickSky">Skywalk</button>
+          <button id="quickHill">Hillside</button>
+          <button id="quickGate">Gate market</button>
+        </div>
+        <button id="walkStart" class="hidden">Explore on foot →</button>
+        <div id="hillCard" class="hidden">
+          <header>Hillside Road <strong id="hillStat">0 m</strong></header>
+          <div id="heightGraph">
+            <canvas width="600" height="114" id="hillLine"></canvas>
+            <input type="range" min="0" max="600" step="1" id="hillCursor"
+              aria-label="Select a point along Hillside Road">
+          </div>
+          <footer>Estimated height above Main Gate<button id="hillSummit">Crest</button></footer>
+        </div>
+        <div id="pinNote" role="status" class="hidden"></div>
+        <div id="mapHover" class="hidden"></div>
+        <div id="north">N</div>
+        <div id="gtaLegend" role="listbox" aria-label="Campus landmarks"></div>
+        <div id="gtaZoneBox">
+          <div id="scaleRule"></div>
+          <div id="gtaZoneName">IISER BHOPAL</div>
+        </div>
+        <div id="mobileMapSheet" role="region" aria-label="Selected destination">
+          <div class="mms-meta">
+            <div class="mms-name" id="mmsName">Destination</div>
+            <div class="mms-dist" id="mmsDist">Tap Drive here</div>
+          </div>
+          <div class="mms-btns">
+            <button id="mmsAerial">Aerial</button>
+            <button id="mmsGo">Drive here</button>
+          </div>
+        </div>
+      </div>
+      <div class="mapInfo">
+        <span class="legend">
+          <span class="l-host">■ Hostels (B)</span>
+          <span class="l-acad">■ Academic (A)</span>
+          <span class="l-spor">■ Sports (C)</span>
+          <span class="l-amen">■ Amenities (D)</span>
+          <span class="l-lamp">● Street lights</span>
+          <small>● Charge</small>
+        </span>
+        <div id="zoomPad">
+          <button id="zoomOut" aria-label="Zoom out">−</button>
+          <button title="Reset zoom" id="zoomReset">100%</button>
+          <button id="zoomIn" aria-label="Zoom in">+</button>
+        </div>
+        <div id="gtaKeys" aria-hidden="true">
+          <span class="gk">Zoom <kbd>−</kbd><kbd>+</kbd></span>
+          <span class="gk">Pan <kbd>Drag</kbd></span>
+          <span class="gk">Drive <kbd>Click</kbd></span>
+          <span class="gk">Close <kbd>Esc</kbd></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="arrival270" class="hidden" aria-label="Choose a student">
+    <div class="id-inner">
+      <div class="tag270"><i></i> BHOURI &nbsp; / &nbsp; 2.8.0 preview</div>
+      <h1>Campus <em>Life</em></h1>
+      <div class="choose270">Choose your student</div>
+      <div class="seg270">
+        <button id="chooseMale">Male</button><button id="chooseFemale">Female</button>
+      </div>
+      <div id="where270">
+        <div class="choose270">Start at</div>
+        <div class="seg270"><button id="avenue270">Sports Ave</button><button id="library270">Library</button><button id="ideation270">Ideation Hut</button></div>
+      </div>
+      <div class="go270">
+        <button id="pickGo"><span id="pickText">Start Free roam</span><b>↗</b></button>
+        <button id="pickBack">Back</button>
+      </div>
+      <p id="how270"></p>
+    </div>
+    <div id="turn270" title="Drag to rotate"></div>
+    <button id="see270" aria-label="Change preview">Full body</button>
+  </section>
+  <div id="lifePrompt" role="group" class="hidden" aria-label="Nearby activities">
+    <div id="power270" class="hidden"><i></i><b id="needle270"></b></div>
+    <button id="call270" class="hidden">Whistle</button>
+    <button id="do270">Interact</button>
+    <button id="exit270" class="hidden">End</button>
+  </div>
+  <section id="talk270" class="hidden" role="dialog" aria-labelledby="who270" aria-modal="true">
+    <div class="conversation270">
+      <div class="tag270"><i></i><span id="kicker270"></span><button id="end270" aria-label="Leave">×</button></div>
+      <h2 id="who270"></h2>
+      <p id="say270"></p>
+      <div id="answers270"></div>
+      <footer id="pocket270"></footer>
+    </div>
+  </section>
+
+  <section id="tour" class="hidden" aria-label="Campus views">
+    <div class="bar-top">
+      <div class="viewBrand"><span class="iconDot"></span> IISER BHOPAL <span class="brsep"></span> CAMPUS VIEWS</div>
+      <div class="tour-top-actions">
+        <button id="tourTodBtn" title="Cycle lighting (L)" aria-label="Cycle lighting"></button>
+        <button id="tourOrbitBtn" title="Auto-orbit camera (Space)" aria-label="Toggle auto-orbit">Orbit</button>
+        <button id="tourHideBtn" title="Hide UI (F)" aria-label="Hide controls">Clean</button>
+        <button id="returnView" title="Close views (Esc)" data-icon="x" aria-label="Close campus views"></button>
+      </div>
+    </div>
+    <div class="tourTools">
+      <button title="Previous view (←)" id="prv" aria-label="Previous view" data-icon="arrow"></button>
+      <div class="viewInfo">
+        <div id="stepNo"></div>
+        <select id="tourJump" aria-label="Jump to campus view"></select>
+        <div id="placeName" class="hidden"></div>
+      </div>
+      <button title="Next view (→)" id="nxt" aria-label="Next view" data-icon="arrow"></button>
+      <button id="toSite">Drive here</button>
+    </div>
+    <div class="tourGuide">Drag to orbit &nbsp;·&nbsp; Scroll to zoom &nbsp;·&nbsp; ← → Change view &nbsp;·&nbsp; Space
+      Auto-orbit &nbsp;·&nbsp; L Lighting &nbsp;·&nbsp; F Clean view</div>
+  </section>
+
+  <div id="portrait" class="coast hidden">
+    <span data-icon="rotate"></span>
+    <h2>Rotate to drive</h2>
+    <p>Turn your phone sideways for a wider road view.</p>
+    <button id="vertical" class="primary">Play upright</button>
+  </div>
+  </body>
+</html>

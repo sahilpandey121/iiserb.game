@@ -1,0 +1,817 @@
+{
+  "failures": [],
+  "results": {
+    "routes": {
+      "failures": [],
+      "traffic": 9,
+      "access": {
+        "Campus footpath": [
+          26,
+          25,
+          25
+        ],
+        "Hilltop steps": [
+          7,
+          7,
+          7
+        ],
+        "Hill trail": [
+          5,
+          5,
+          5
+        ],
+        "Sports walk": [
+          6,
+          6,
+          6
+        ],
+        "road": [
+          712,
+          712,
+          712
+        ],
+        "Upper walk": [
+          3,
+          3,
+          3
+        ],
+        "Ensemble walk": [
+          5,
+          5,
+          5
+        ],
+        "Pond walk": [
+          4,
+          4,
+          4
+        ],
+        "Satyavatika": [
+          7,
+          7,
+          7
+        ],
+        "Footpath": [
+          27,
+          27,
+          27
+        ],
+        "Library forecourt": [
+          3,
+          3,
+          3
+        ],
+        "Lawn ramp": [
+          1,
+          1,
+          1
+        ],
+        "Manikarnika walk": [
+          1,
+          1,
+          1
+        ],
+        "Mess walk": [
+          1,
+          1,
+          1
+        ],
+        "Court access": [
+          1,
+          1,
+          1
+        ]
+      },
+      "parking": [
+        [
+          22,
+          -338.9254664161859,
+          37.08891077708755,
+          "Sports walk",
+          {
+            "x": -359.22662966701625,
+            "z": 31.159653687600546
+          },
+          false
+        ],
+        [
+          56,
+          -435.0160210435622,
+          112.76827053835417,
+          "Hostel loop",
+          {
+            "x": -471.3256230656156,
+            "z": 87.19655170361882
+          },
+          false
+        ],
+        [
+          60,
+          -621.5851669379741,
+          90.04925983776067,
+          "Hostel loop",
+          {
+            "x": -585.0669350301422,
+            "z": 63.187766689319055
+          },
+          false
+        ]
+      ],
+      "openDriving": {
+        "straight": 192,
+        "excluded": [
+          [
+            15,
+            17
+          ]
+        ]
+      },
+      "graph": {
+        "arrivals": 64,
+        "connected": 552,
+        "swept": 552
+      },
+      "views": 56,
+      "drives": [
+        [
+          "19 to 22",
+          true,
+          318,
+          8,
+          8,
+          null,
+          -338,
+          35
+        ],
+        [
+          "22 to 0",
+          true,
+          1542,
+          41,
+          41,
+          null,
+          1020,
+          105
+        ],
+        [
+          "0 to 56",
+          true,
+          1624,
+          40,
+          40,
+          null,
+          -433,
+          112
+        ],
+        [
+          "0 to 60",
+          true,
+          1966,
+          53,
+          53,
+          null,
+          -622,
+          88
+        ],
+        [
+          "9 to 45",
+          true,
+          291,
+          14,
+          14,
+          null,
+          327,
+          18
+        ],
+        [
+          "9 to 44",
+          true,
+          198,
+          10,
+          10,
+          null,
+          199,
+          -18
+        ],
+        [
+          "44 to 45",
+          true,
+          159,
+          7,
+          7,
+          null,
+          327,
+          18
+        ],
+        [
+          "0 to 63",
+          true,
+          41,
+          7,
+          7,
+          null,
+          1062,
+          95
+        ],
+        [
+          "63 to 0",
+          true,
+          41,
+          7,
+          7,
+          null,
+          1023,
+          105
+        ],
+        [
+          "0 to 54",
+          true,
+          64,
+          5,
+          5,
+          null,
+          1050,
+          70
+        ],
+        [
+          "54 to 0",
+          true,
+          64,
+          5,
+          5,
+          null,
+          1023,
+          105
+        ],
+        [
+          "17 to 16",
+          true,
+          103,
+          5,
+          5,
+          null,
+          -496,
+          152
+        ],
+        [
+          "leg 1",
+          true,
+          618,
+          30,
+          30,
+          null,
+          485,
+          -8
+        ],
+        [
+          "leg 2",
+          true,
+          180,
+          14,
+          14,
+          null,
+          328,
+          21
+        ],
+        [
+          "leg 3",
+          true,
+          159,
+          7,
+          7,
+          null,
+          199,
+          -18
+        ],
+        [
+          "leg 4",
+          true,
+          185,
+          7,
+          7,
+          null,
+          288,
+          -119
+        ],
+        [
+          "leg 5",
+          true,
+          432,
+          14,
+          14,
+          null,
+          73,
+          17
+        ],
+        [
+          "leg 6",
+          true,
+          654,
+          12,
+          12,
+          null,
+          -494,
+          -58
+        ],
+        [
+          "leg 7",
+          true,
+          318,
+          8,
+          8,
+          null,
+          -338,
+          35
+        ],
+        [
+          "leg 8",
+          true,
+          1542,
+          41,
+          41,
+          null,
+          1020,
+          105
+        ],
+        [
+          "lap 1",
+          true,
+          618,
+          30,
+          30,
+          null,
+          484,
+          -8
+        ],
+        [
+          "lap 2",
+          true,
+          182,
+          14,
+          14,
+          null,
+          327,
+          21
+        ],
+        [
+          "lap 3",
+          true,
+          163,
+          7,
+          7,
+          null,
+          199,
+          -18
+        ],
+        [
+          "lap 4",
+          true,
+          183,
+          7,
+          7,
+          null,
+          289,
+          -119
+        ],
+        [
+          "lap 5",
+          true,
+          431,
+          14,
+          14,
+          null,
+          73,
+          17
+        ],
+        [
+          "lap 6",
+          true,
+          656,
+          12,
+          12,
+          null,
+          -494,
+          -58
+        ],
+        [
+          "lap 7",
+          true,
+          317,
+          8,
+          8,
+          null,
+          -339,
+          36
+        ],
+        [
+          "lap 8",
+          true,
+          1534,
+          40,
+          41,
+          null,
+          1014,
+          107
+        ],
+        [
+          "gate -18 false",
+          true,
+          83,
+          2,
+          2,
+          null,
+          1061,
+          94
+        ],
+        [
+          "gate 67 false",
+          true,
+          83,
+          2,
+          2,
+          null,
+          983,
+          116
+        ],
+        [
+          "gate 47.8 false",
+          true,
+          348,
+          2,
+          2,
+          null,
+          1087,
+          267
+        ],
+        [
+          "gate 60.2 false",
+          true,
+          348,
+          2,
+          2,
+          null,
+          1014,
+          -72
+        ],
+        [
+          "gate -18 true",
+          true,
+          83,
+          2,
+          2,
+          null,
+          1061,
+          94
+        ],
+        [
+          "gate 67 true",
+          true,
+          83,
+          2,
+          2,
+          null,
+          983,
+          116
+        ],
+        [
+          "gate 47.8 true",
+          true,
+          348,
+          2,
+          2,
+          null,
+          1087,
+          267
+        ],
+        [
+          "gate 60.2 true",
+          true,
+          348,
+          2,
+          2,
+          null,
+          1014,
+          -72
+        ],
+        [
+          "underpass",
+          true,
+          35,
+          2,
+          2,
+          null,
+          98,
+          -131
+        ]
+      ],
+      "shuttleDrives": {
+        "completed": 552,
+        "attempted": 552,
+        "misses": []
+      },
+      "geometry": {
+        "edges": 960,
+        "vertices": 444
+      },
+      "lap": [
+        [
+          1,
+          2,
+          false,
+          0
+        ],
+        [
+          2,
+          3,
+          false,
+          0
+        ],
+        [
+          3,
+          4,
+          false,
+          0
+        ],
+        [
+          4,
+          5,
+          true,
+          0
+        ],
+        [
+          5,
+          6,
+          false,
+          0
+        ],
+        [
+          6,
+          7,
+          false,
+          0
+        ],
+        [
+          7,
+          8,
+          true,
+          0
+        ],
+        [
+          8,
+          9,
+          false,
+          0
+        ]
+      ],
+      "hill": [
+        {
+          "dir": 1,
+          "error": 1.4669041431311598,
+          "max": 1.5095200254387378,
+          "hits": 0
+        },
+        {
+          "dir": -1,
+          "error": 1.4224358752601858,
+          "max": 1.4803234192035555,
+          "hits": 0
+        }
+      ],
+      "stairs": [
+        {
+          "name": "Cell",
+          "top": 20.8814999998393,
+          "bottom": -2.29928021535115
+        },
+        {
+          "name": "Central stairs",
+          "top": 20.88149999993419,
+          "bottom": -2.2992802153511462
+        },
+        {
+          "name": "Infinity",
+          "top": 20.881499999509103,
+          "bottom": -2.299280215351206
+        },
+        {
+          "name": "LHC Lawn",
+          "top": 20.881499999950513,
+          "bottom": -2.29928021535129
+        },
+        {
+          "name": "Library east",
+          "top": 20.881499999930426,
+          "bottom": -2.2992802153514895
+        }
+      ],
+      "gl": 0
+    },
+    "sports-and-hut": {
+      "failures": [],
+      "panels": [
+        0,
+        16,
+        5
+      ],
+      "doorPasses": 10,
+      "dogs": 16,
+      "dogPoses": 19200,
+      "gl": 0
+    },
+    "campus-life": {
+      "checks": [
+        "Student selection opens",
+        "Female and full body preview",
+        "Library start on foot",
+        "Looking out from Library doors",
+        "Male and Ideation Hut start",
+        "Dogs near the hut",
+        "Whistle and approach",
+        "Eight dog actions",
+        "Pet motion and trust",
+        "Biscuit and trust",
+        "Call to side",
+        "Follow",
+        "Wait",
+        "Ball launched",
+        "Ball collected and brought back",
+        "Sit",
+        "Return to home range",
+        "Night rest",
+        "Coffee shop in reach",
+        "Drink spend and sprint bonus",
+        "Basketball interaction",
+        "Basketball starts",
+        "Basketball five green shots",
+        "Football interaction",
+        "Football starts",
+        "Football five green shots",
+        "Cycle in reach",
+        "Cycle borrowed",
+        "Cycle moves",
+        "Cycle parked",
+        "Conversations vary by time and area",
+        "Offer ride",
+        "Passenger boards and destination active",
+        "Passenger drop-off when stopped",
+        "Invite companion on foot",
+        "Complete walk together",
+        "Saved progress",
+        "Cancel practice",
+        "Default drive reset",
+        "Exit from parked vehicle",
+        "Library waypoint leaves player in place",
+        "LHC short stairs up",
+        "Side landing",
+        "Upper flight toward Library",
+        "Upper flight down",
+        "Return across landing",
+        "LHC short stairs down"
+      ],
+      "failures": [],
+      "localDogs": 6,
+      "cycleMetres": 0.8508355297819983,
+      "distinctLines": 24,
+      "sideWalk": [
+        {
+          "label": "LHC short stairs up",
+          "error": 0.01445434022010828,
+          "y": 14.304999997902383,
+          "bigStep": 0.01778444444259719,
+          "grounded": true
+        },
+        {
+          "label": "Side landing",
+          "error": 0.01681355027279875,
+          "y": 14.304999999999998,
+          "bigStep": 6.915428230058751e-10,
+          "grounded": true
+        },
+        {
+          "label": "Upper flight toward Library",
+          "error": 0.03410185211496131,
+          "y": 15.658999999999999,
+          "bigStep": 0.010454812097599131,
+          "grounded": true
+        },
+        {
+          "label": "Upper flight down",
+          "error": 0.03393353806789596,
+          "y": 14.305000000001257,
+          "bigStep": 0.010454836829529413,
+          "grounded": true
+        },
+        {
+          "label": "Return across landing",
+          "error": 0.016510803169640074,
+          "y": 14.305000000000001,
+          "bigStep": 4.1389114358025836e-13,
+          "grounded": true
+        },
+        {
+          "label": "LHC short stairs down",
+          "error": 0.013841564686618932,
+          "y": 13.176494474294932,
+          "bigStep": 0.017784277378575908,
+          "grounded": true
+        }
+      ],
+      "students": 145,
+      "cycles": 11,
+      "dogs": 16,
+      "gl": 0
+    },
+    "release": {
+      "checks": [
+        "Stocked bays and distinct vehicle IDs",
+        "Individual NPC appearances and adult majority",
+        "Waypoints leave position unchanged",
+        "Turn away clears prompt",
+        "Hidden action is inert",
+        "Stale prompt rejected",
+        "E mash cannot advance sports",
+        "Face an academic NPC",
+        "400 ms dialogue cooldown",
+        "E closes subtitle",
+        "Escape returns to play",
+        "Repeated E at 64 landmarks produces no on-foot displacement",
+        "cycle prompt",
+        "cycle possession",
+        "cycle entry debounce",
+        "cycle side exit",
+        "bike prompt",
+        "bike possession",
+        "bike entry debounce",
+        "bike side exit",
+        "rickshaw prompt",
+        "rickshaw possession",
+        "rickshaw entry debounce",
+        "rickshaw side exit",
+        "car prompt",
+        "car possession",
+        "car entry debounce",
+        "car side exit",
+        "Light scrape does not count",
+        "Sustained contact counted once",
+        "Third impact silently reduces power",
+        "Fifth impact stops and exits silently",
+        "Broken car unavailable",
+        "Malformed records ignored",
+        "No early repair at 14 min 59.999 s",
+        "Take another vehicle during repair",
+        "Saved breakdown restored",
+        "15-minute wall-clock boundary repairs in place",
+        "Repair catches up on reload",
+        "Repaired vehicle drives again",
+        "Stopped traffic car transfers control",
+        "Roadside NPC waves at e-rickshaw",
+        "Accepted ride has one passenger",
+        "Stopped drop-off and small fare",
+        "Terrace ascent 1",
+        "Terrace ascent 2",
+        "Terrace ascent 3",
+        "Terrace ascent 4",
+        "Terrace ascent 5",
+        "Three 45 cm grass tiers",
+        "Terrace descent 4",
+        "Terrace descent 3",
+        "Terrace descent 2",
+        "Terrace descent 1",
+        "Terrace descent 0",
+        "Platform ramp up",
+        "Upper platform height",
+        "Platform ramp down",
+        "Boundary wall blocks walking",
+        "Vehicle stopped at wall",
+        "Vehicle stopped at tier",
+        "Marked planting removed",
+        "Covered AB2 branches have decks",
+        "Blur freezes game",
+        "Resume without catch-up"
+      ],
+      "failures": [],
+      "measures": {
+        "fleet": 277,
+        "bays": 25,
+        "maxActionMovement": 0,
+        "speedSample": [
+          3.2995599382713743,
+          1.653940757818418
+        ],
+        "top": 14.426999444767139
+      },
+      "gl": 0
+    },
+    "touch-844": {
+      "failures": [],
+      "width": 844,
+      "height": 390,
+      "gl": 0
+    },
+    "touch-740": {
+      "failures": [],
+      "width": 740,
+      "height": 360,
+      "gl": 0
+    }
+  }
+}
